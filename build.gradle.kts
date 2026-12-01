@@ -37,7 +37,7 @@ dependencies {
     testImplementation("org.mock-server:mockserver-netty:7.6.0")
     testImplementation("com.ninja-squad:springmockk:5.0.1")
     testImplementation("org.assertj:assertj-core:3.27.7")
-    testImplementation("org.awaitility:awaitility-kotlin:4.3.0")
+    testImplementation("org.awaitility:awaitility-kotlin:4.4.0")
     testImplementation("io.jsonwebtoken:jjwt-impl:0.13.0")
     testImplementation("io.jsonwebtoken:jjwt-jackson:0.13.0")
     testImplementation("io.cucumber:cucumber-spring:7.34.8")
