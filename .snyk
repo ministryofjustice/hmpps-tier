@@ -1,0 +1,8 @@
+version: v1.25.1
+ignore:
+  SNYK-JAVA-ORGGLASSFISHJAXB-20883142:
+    - 'org.glassfish.jaxb:jaxb-core@4.0.9':
+        reason: 'The affected JAXB unmarshalling path is not used with untrusted XML. Hibernate brings JAXB in transitively; no patched release is available.'
+        expires: '2027-03-01T00:00:00.000Z'
+        created: '2026-12-07T00:00:00.000Z'
+patch: {}
