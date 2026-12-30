@@ -1,7 +1,7 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
-    id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.6"
+    id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.7"
     kotlin("plugin.spring") version "2.5.0"
     kotlin("plugin.jpa") version "2.5.0"
     jacoco
@@ -19,7 +19,7 @@ dependencies {
     implementation("uk.gov.justice.service.hmpps:hmpps-kotlin-spring-boot-starter:3.1.0")
     implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-starter:7.7.0")
     implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.3.1")
-    implementation("io.hypersistence:hypersistence-utils-hibernate-71:3.16.1")
+    implementation("io.hypersistence:hypersistence-utils-hibernate-71:3.16.2")
     implementation(platform("io.sentry:sentry-bom:8.69.1"))
     implementation("io.sentry:sentry-spring-boot-4")
     implementation("io.sentry:sentry-logback")
